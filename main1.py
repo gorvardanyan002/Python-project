@@ -82,4 +82,4 @@
 #     arr[i], arr[min_index] = arr[min_index], arr[i]
 # print(arr)
 
-print("HELLO GOR3")
+print("HELLO GOR2")
