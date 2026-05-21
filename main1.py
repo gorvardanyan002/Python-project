@@ -82,4 +82,6 @@
 #     arr[i], arr[min_index] = arr[min_index], arr[i]
 # print(arr)
 
-print("HELLO GOR2")
+name = "Gor"
+age = 5
+print(f"Hello my name is {name} I am {age} years old")
