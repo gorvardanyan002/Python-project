@@ -1,0 +1,797 @@
+<!--<!DOCTYPE html> ը browser-ին ասում է, որ էջը HTML5 document է։-->
+ <!DOCTYPE html>
+<html>
+
+<!--<head>-ը մի հատված է, որը չի երևում էջում, բայց պահում է էջի կարևոր “ուղեղային” ինֆորմացիան։-->
+<head>
+<title>Title of the document</title>
+</head>
+
+<body>
+The content of the document......
+</body>
+
+
+<head>
+  <title>Title of the document</title>
+</head>
+
+<!--<hgroup>-ը նախատեսված էր մի քանի heading-ներ (վերնագրեր) խմբավորելու համար՝ օրինակ <h1> + ենթավերնագիր։-->
+<hgroup>
+  <h1>My Website</h1>
+  <h2>Learn HTML easily</h2>
+</hgroup>
+
+
+<!--<body>-ը HTML document-ի հիմնական մասն է։-->
+<!--Այնտեղ գրվում է ամբողջ content-ը, որը user-ը տեսնում է browser-ում։-->
+<body>
+  <h1>This is a heading</h1>
+  <p>This is a paragraph.</p>
+</body>
+
+
+<!--<a> օգտագործվում է link ստեղծելու համար։-->
+<a href="https://www.w3schools.com">Visit W3Schools.com!</a>
+
+
+<!-- <abbr>  օգտագործվում է abbreviation (կրճատում) կամ acronym գրելու համար։-->
+The <abbr title="World Health Organization">WHO</abbr> was founded in 1948.
+
+
+<!-- <address> օգտագործվում է contact information գրելու համար։-->
+<address>
+Written by <a href="mailto:webmaster@example.com">Jon Doe</a>.<br>
+Visit us at:<br>
+Example.com<br>
+Box 564, Disneyland<br>
+USA
+</address>
+
+<!--<area>  օգտագործվում է image map-ի մեջ clickable areas ստեղծելու համար։-->
+<img src="workplace.jpg" alt="Workplace" usemap="#workmap" width="400" height="379">
+
+
+<!--<map>-ը օգտագործվում է image map ստեղծելու համար՝ այսինքն՝ նկարի տարբեր մասերը դարձնելու clickable (սեղմվող) հղումներ։-->
+<map name="workmap">
+  <area shape="rect" coords="34,44,270,350" alt="Computer" href="computer.htm">
+  <area shape="rect" coords="290,172,333,250" alt="Phone" href="phone.htm">
+  <area shape="circle" coords="337,300,44" alt="Cup of coffee" href="coffee.htm">
+</map>
+
+
+<!--<article> tag-ը semantic HTML tag է։-->
+<!--այնպիսի content, որը կարելի է առանձնացնել էջից ու առանձին օգտագործել։-->
+<article>
+<h2>Google Chrome</h2>
+<p>Google Chrome is a web browser developed by Google, released in 2008. Chrome is the world's most popular web browser today!</p>
+</article>
+
+<article>
+<h2>Mozilla Firefox</h2>
+<p>Mozilla Firefox is an open-source web browser developed by Mozilla. Firefox has been the second most popular web browser since January, 2018.</p>
+</article>
+
+<article>
+<h2>Microsoft Edge</h2>
+<p>Microsoft Edge is a web browser developed by Microsoft, released in 2015. Microsoft Edge replaced Internet Explorer.</p>
+</article>
+
+
+<!--<audio> օգտագործվում է web page-ում audio/music ավելացնելու համար։-->
+<audio controls autoplay loop>
+    <source src="Wys_-_Snowman_67737390.mp3" type="audio/mpeg">
+</audio>
+
+
+<!--<b> օգտագործվում է text-ը bold (հաստ) ցույց տալու համար։-->
+<p>This is normal text - <b>and this is bold text</b>.</p>
+
+
+<!--<base>-ը օգտագործվում է page-ի բոլոր relative links-երի համար հիմնական URL սահմանելու համար։-->
+<head>
+  <base href="https://www.w3schools.com/" target="_blank">
+</head>
+
+<body>
+
+<!--<img>-ը օգտագործվում է նկար (image) ցույց տալու համար էջում։-->
+<img src="images/stickman.gif" width="24" height="39" alt="Stickman">
+<a href="tags/tag_base.asp">HTML base Tag</a>
+</body>
+
+<!--<bdi> Օգտագործվում է տարբեր լեզուների text direction-ը ճիշտ պահելու համար։-->
+<ul>
+  <li>User <bdi>hrefs</bdi>: 60 points</li>
+  <li>User <bdi>jdoe</bdi>: 80 points</li>
+  <li>User <bdi>إيان</bdi>: 90 points</li>
+</ul>
+
+
+<!--<bdo>Այն ստիպում է text-ը գրվի ձախից աջ (ltr) կամ աջից ձախ (rtl)-->
+<bdo dir="rtl">
+This text will go right-to-left.
+</bdo>
+
+
+<!--<blockquote>-ը օգտագործվում է երկար quote (մեջբերում) գրելու համար։-->
+<blockquote cite="http://www.worldwildlife.org/who/index.html">
+For 50 years, WWF has been protecting the future of nature. The world's leading conservation organization, WWF works in 100 countries and is supported by 1.2 million members in the United States and close to 5 million globally.
+</blockquote>
+
+
+<!--<br>-ը օգտագործվում է line break (նոր տող) ստեղծելու համար։-->
+<p>To force<br> line breaks<br> in a text,<br> use the br<br> element.</p>
+
+
+<!--<button>-ը օգտագործվում է button (կոճակ) ստեղծելու համար։-->
+<button type="button">Click Me!</button>
+
+<button>
+    ❤️ Like
+</button>
+
+
+
+<!--<canvas>-ը թույլ է տալիս նկարել գրաֆիկա-->
+<canvas id="myCanvas">
+</canvas>
+
+<script>
+let canvas = document.getElementById("myCanvas");
+let ctx = canvas.getContext("2d");
+ctx.fillStyle = "#FF0000";
+ctx.fillRect(0, 0, 80, 80);
+</script>
+
+
+<!--<caption>-ը օգտագործվում է աղյուսակի (table) վերնագիր գրելու համար։-->
+<table>
+  <caption>Monthly savings</caption>
+  <tr>
+    <th>Month</th>
+    <th>Savings</th>
+  </tr>
+  <tr>
+    <td>January</td>
+    <td>$100</td>
+  </tr>
+</table>
+
+
+
+<!--<cite>-ը օգտագործվում է ստեղծագործության կամ աղբյուրի անվանումը նշելու համար։-->
+<p><cite>The Scream</cite> by Edward Munch. Painted in 1893.</p>
+
+
+<!--<code>-ը օգտագործվում է կոդ (programming code) ցույց տալու համար։-->
+<p>The HTML <code>button</code> tag defines a clickable button.</p>
+
+<p>The CSS <code>background-color</code> property defines the background color of an element.</p>
+
+
+
+<!--<col>-ը օգտագործվում է table-ի սյուները (columns) ձևավորելու համար։-->
+<!--<colgroup>-ը օգտագործվում է table սյուները խմբավորելու և դրանց style տալու համար։-->
+<table>
+  <colgroup>
+    <col span="2" style="background-color:rgb(0, 255, 21)">
+    <col style="background-color:rgba(33, 2, 211, 0.986)">
+  </colgroup>
+  <tr>
+    <th>ISBN</th>
+    <th>Title</th>
+    <th>Price</th>
+  </tr>
+  <tr>
+    <td>3476896</td>
+    <td>My first HTML</td>
+    <td>$53</td>
+  </tr>
+</table>
+
+
+
+<!--<data> օգտագործվում է տվյալը (data value) և դրա ընթեռնելի անունը կապելու համար։-->
+<ul>
+  <li><data value="21053">Cherry Tomato</data></li>
+  <li><data value="21054">Beef Tomato</data></li>
+  <li><data value="21055">Snack Tomato</data></li>
+</ul>
+
+
+
+<!--<datalist>-ը օգտագործվում է input-ի համար առաջարկների (autocomplete suggestions) ցուցակ ստեղծելու համար։-->
+<label for="browser">Choose your browser from the list:</label>
+<input list="browsers" name="browser" id="browser">
+
+<datalist id="browsers">
+  <option value="Edge">
+  <option value="Firefox">
+  <option value="Chrome">
+  <option value="Opera">
+  <option value="Safari">
+</datalist>
+
+
+<!-- !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!-->
+<!--<dd>-ը նշանակում է Description Data և օգտագործվում է definition list-ում ինչ-որ տերմինի բացատրությունը գրելու համար։-->
+<dl>
+  <dt>Coffee</dt>
+  <dd>Black hot drink</dd>
+  <dt>Milk</dt>
+  <dd>White cold drink</dd>
+</dl>
+
+
+<!--<del>-ը նշանակում է deleted text՝ այսինքն ջնջված կամ հանված տեքստ։-->
+<p>My favorite color is <del>blue</del> <ins>red</ins>!</p>
+
+
+<!--<details>-ը ստեղծում է բացվող/փակվող (collapsible) բլոկ։-->
+<details>
+  <summary>Epcot Center</summary>
+  <p>Epcot is a theme park at Walt Disney World Resort featuring exciting attractions, international pavilions, award-winning fireworks and seasonal special events.</p>
+</details>
+
+
+<!--<dfn>-ը նշանակում է definition term՝ այսինքն՝ տերմինի սահմանումը (definition) ցույց տալու համար։-->
+<p><dfn>HTML</dfn> is the standard markup language for creating web pages.</p>
+
+
+
+<!--<div>-ը նշանակում է division (բաժանում) և օգտագործվում է էջի մասերը խմբավորելու համար։-->
+<head>
+<style>
+.myDiv {
+  border: 5px outset red;
+  background-color: lightblue;
+  text-align: center;
+}
+</style>
+</head>
+<body>
+
+<div class="myDiv">
+  <h2>This is a heading in a div element</h2>
+  <p>This is some text in a div element.</p>
+</div>
+
+</body>
+
+
+
+<!--<dialog>-ը օգտագործվում է popup window (դիալոգ, պատուհան) ստեղծելու համար։-->
+<dialog open>This is an open dialog window</dialog>
+
+<!--!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!-->
+<!--<dl>-ը նշանակում է Description List՝ այսինքն բացատրական ցուցակ (dictionary style list)։-->
+<dl>
+  <dt>Coffee</dt>
+  <dd>Black hot drink</dd>
+  <dt>Milk</dt>
+  <dd>White cold drink</dd>
+</dl>
+
+
+<!--<em>-ը նշանակում է emphasis՝ այսինքն շեշտադրում (emphasis)։-->>
+<p>You <em>have</em> to hurry up!</p>
+
+<p>We <em>cannot</em> live like this.</p>
+
+
+<!--<embed>-ը օգտագործվում է external content ներմուծելու համար էջի մեջ՝ օրինակ PDF, video, audio կամ այլ file։-->
+<embed type="video/webm" src="c:\Users\gorva\OneDrive\Рабочий стол\workspace\HTML-Exercises\meme_ago3HKiipn1ME1_E.mp4" width="400" height="300">
+
+
+<!--<fieldset>-ը օգտագործվում է form-ի ներսում մի քանի input-ները խմբավորելու համար։-->
+<form action="/action_page.php">
+  <fieldset>
+    <legend>Personalia:</legend>
+    <label for="fname">First name:</label>
+    <input type="text" id="fname" name="fname"><br><br>
+    <label for="lname">Last name:</label>
+    <input type="text" id="lname" name="lname"><br><br>
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email"><br><br>
+    <label for="birthday">Birthday:</label>
+    <input type="date" id="birthday" name="birthday"><br><br>
+    <input type="submit" value="Submit">
+  </fieldset>
+</form>
+
+
+<!--<figcaption>-ը օգտագործվում է նկարի կամ figure-ի նկարագրություն (caption) գրելու համար։-->
+<figure>
+  <img src="pic_trulli.jpg" alt="Trulli" style="width:100%">
+  <figcaption>Fig.1 - Trulli, Puglia, Italy.</figcaption>
+</figure>
+
+
+<!--<footer>-ը օգտագործվում է էջի կամ section-ի վերջի մասը (footer) ստեղծելու համար։-->
+<footer>
+  <p>Contact: example@mail.com</p>
+  <p>Follow us on social media</p>
+</footer>
+
+
+
+<!--<form>-ը օգտագործվում է user-ից տվյալներ հավաքելու համար (input form)։-->
+<form action="/action_page.php" method="get">
+  <label for="fname">First name:</label>
+  <input type="text" id="fname" name="fname"><br><br>
+  <label for="lname">Last name:</label>
+  <input type="text" id="lname" name="lname"><br><br>
+  <input type="submit" value="Submit">
+</form>
+    
+
+<!--<h1>-ից <h6> Դրանք ցույց են տալիս էջի կառուցվածքը՝ մեծից փոքր։-->
+<h1>This is heading 1</h1>
+<h2>This is heading 2</h2>
+<h3>This is heading 3</h3>
+<h4>This is heading 4</h4>
+<h5>This is heading 5</h5>
+<h6>This is heading 6</h6>
+
+
+
+<!--<header>-ը օգտագործվում է էջի կամ բաժնի սկզբնական մասի (header) համար։-->
+<article>
+  <header>
+    <h1>A heading here</h1>
+    <p>Posted by John Doe</p>
+    <p>Some additional information here</p>
+  </header>
+  <p>Lorem Ipsum dolor set amet....</p>
+</article>
+
+
+
+<!--<i>-ը օգտագործվում է text-ը italic (թեք գրված) դարձնելու համար-->
+<p><i>Lorem ipsum</i> is the most popular filler text in history.</p>
+
+<p>The <i>RMS Titanic</i>, a luxury steamship, sank on April 15, 1912 after striking an iceberg.</p>
+
+
+
+<!--<iframe>-ը օգտագործվում է մեկ web page-ի ներսում ուրիշ web page կամ content ցուցադրելու համար։-->
+<iframe 
+  src="https://www.wikipedia.org/"
+  width="600"
+  height="400">
+</iframe>
+
+
+<!--<ins>-ը նշանակում է inserted text՝ այսինքն ավելացված կամ նոր տեղադրված տեքստ։-->
+<p>My favorite color is <del>blue</del> <ins>red</ins>!</p>
+    
+
+<!--<kbd>-ը օգտագործվում է keyboard input (ստեղնաշարի սեղմում) ցույց տալու համար։-->
+<p>Press <kbd>Ctrl</kbd> + <kbd>C</kbd> to copy text (Windows).</p>
+
+<p>Press <kbd>Cmd</kbd> + <kbd>C</kbd> to copy text (Mac OS).</p>
+
+
+<!--<label>-ը օգտագործվում է input դաշտերի անուն (label) տալու համար։-->
+<form action="/action_page.php">
+  <input type="radio" id="html" name="fav_language" value="HTML">
+  <label for="html">HTML</label><br>
+  <input type="radio" id="css" name="fav_language" value="CSS">
+  <label for="css">CSS</label><br>
+  <input type="radio" id="javascript" name="fav_language" value="JavaScript">
+  <label for="javascript">JavaScript</label><br><br>
+  <input type="submit" value="Submit">
+</form>
+
+
+<!--<li>-ը նշանակում է list item՝ այսինքն ցուցակի մեկ տարր։-->
+<ol>
+  <li>Coffee</li>
+  <li>Tea</li>
+  <li>Milk</li>
+</ol>
+
+<ul>
+  <li>Coffee</li>
+  <li>Tea</li>
+  <li>Milk</li>
+</ul>
+
+
+<!--<mark>-ը օգտագործվում է text-ը highlight (ընդգծված/նշված) ցույց տալու համար։-->
+<p>Do not forget to buy <mark>milk</mark> today.</p>
+
+
+<!--<menu>-ը օգտագործվում է menu (մենյու / ցուցակ) ստեղծելու համար։
+Այն նման է <ul>-ին, բայց semantic առումով նախատեսված է command-ների կամ action-ների ցուցակի համար։-->
+<menu>
+  <li>Coffee</li>
+  <li>Tea</li>
+  <li>Milk</li>
+</menu>
+
+
+<!--<meta>-ը օգտագործվում է էջի մասին լրացուցիչ (meta) ինֆորմացիա տալու համար։
+Այն չի երևում էջում, բայց կարևոր է browser-ի ու Google-ի համար։-->
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Free Web tutorials">
+  <meta name="keywords" content="HTML, CSS, JavaScript">
+  <meta name="author" content="John Doe">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+
+
+<!--<meter>-ը օգտագործվում է չափման արժեք (measurement) ցույց տալու համար-->
+<label for="disk_c">Disk usage C:</label>
+<meter id="disk_c" value="2" min="0" max="10">2 out of 10</meter><br>
+
+<label for="disk_d">Disk usage D:</label>
+<meter id="disk_d" value="0.6">60%</meter>
+
+
+
+<!--<nav>-ը օգտագործվում է navigation (կայքի մենյու, հղումների բաժին) ստեղծելու համ-->
+<nav>
+  <a href="/html/">HTML</a> |
+  <a href="/css/">CSS</a> |
+  <a href="/js/">JavaScript</a> |
+  <a href="/python/">Python</a>
+</nav>
+
+
+<!--<noscript>-ը օգտագործվում է այն դեպքում, երբ user-ի browser-ում JavaScript-ը անջատված է կամ չի աշխատում։-->
+<script>
+document.write("Hello World!")
+</script>
+<noscript>Your browser does not support JavaScript!</noscript>
+
+
+<!--<ol>-ը նշանակում է Ordered List՝ այսինքն համարակալված ցուցակ։-->
+<ol>
+  <li>Coffee</li>
+  <li>Tea</li>
+  <li>Milk</li>
+</ol>
+
+<ol start="50">
+  <li>Coffee</li>
+  <li>Tea</li>
+  <li>Milk</li>
+</ol>
+
+
+
+<!--<optgroup>-ը օգտագործվում է <select> dropdown-ի options-ը խմբավորելու համար։-->
+<label for="cars">Choose a car:</label>
+<select  name="cars" id="cars">
+
+<!--<option>-ը որը օգտագործվում է dropdown (select menu)-ի ներսում ընտրելի տարբերակ ստեղծելու համար։-->
+  <optgroup label="Swedish Cars">
+    <option value="volvo">Volvo</option>
+    <option value="saab">Lexus</option>
+  </optgroup>
+  <optgroup label="German Cars">
+    <option value="mercedes">Mercedes</option>
+    <option value="audi">Audi</option>
+  </optgroup>
+</select>
+
+
+
+<!--<output>-ը օգտագործվում է calculation-ի կամ script-ի արդյունքը (result) ցույց տալու համար։-->
+<form oninput="x.value=parseInt(a.value)+parseInt(b.value)">
+  <input type="range" id="a" value="50">
+  +<input type="number" id="b" value="25">
+  =<output name="x" for="a b"></output>
+</form>
+
+
+
+<!--<param>-ը  օգտագործվում էր <object> tag-ի ներսում լրացուցիչ parameter (կարգավորում) փոխանցելու համար-->
+<object data="horse.wav">
+  <param name="autoplay" value="true">
+</object>
+
+
+<!--<picture>-ը օգտագործվում է responsive images (հարմարվող նկարներ) ստեղծելու համար։-->
+<picture>
+  <source media="(min-width:650px)" srcset="img_pink_flowers.jpg">
+  <source media="(min-width:465px)" srcset="img_white_flower.jpg">
+  <img src="img_orange_flowers.jpg" alt="Flowers" style="width:auto;">
+</picture>
+
+
+
+<!--<pre>-ը նշանակում է preformatted text՝ այսինքն նախապես ձևավորված տեքստ։-->
+<pre>
+Text in a pre element
+is displayed in a fixed-width
+font, and it preserves
+both      spaces and
+line breaks
+</pre>
+
+
+
+
+<!--<progress>-ը օգտագործվում է աշխատանքի ընթացք (progress bar) ցույց տալու համար։-->
+<label for="file">Downloading progress:</label>
+<progress id="file" value="32" max="100"> 32% </progress>
+
+
+
+
+<!--<q>-ը օգտագործվում է կարճ մեջբերում (inline quotation) ցույց տալու համար։
+Browser-ը սովորաբար ավտոմատ ավելացնում է չակերտներ (“ ”) դրա շուրջ։-->
+<p>WWF's goal is to:
+<q>Build a future where people live in harmony with nature.</q>
+We hope they succeed.</p>
+
+
+
+<!--<rp>-ը օգտագործվում է Ruby annotations-ի fallback text-ի համար։-->
+<ruby>
+漢 <rp>(</rp><rt>ㄏㄢˋ</rt><rp>)</rp>
+</ruby>
+
+
+<!--<ruby>-ը օգտագործվում է հիմնական տեքստին փոքր բացատրություն կամ արտասանություն ավելացնելու համար (հատկապես Japanese / Chinese լեզուներում)։-->
+<ruby>
+漢 <rt> ㄏㄢˋ </rt>
+</ruby>
+
+
+<!--<s>-ը օգտագործվում է text-ը գծով (strikethrough) ցույց տալու համար՝ այսինքն՝ նշելու, որ այն այլևս ճիշտ չէ կամ ուժի մեջ չէ։-->
+<p><s>Only 50 tickets left!</s></p>
+<p>SOLD OUT!</p>
+
+
+<!--<samp> օգտագործվում է ցույց տալու համար ծրագրի կամ համակարգի կողմից ստացված sample output (օրինակ՝ կոնսոլի արդյունք):-->
+<p>Message from my computer:</p>
+
+<p><samp>File not found.<br>Press F1 to continue</samp></p>
+
+
+<!--<script> օգտագործվում է էջի մեջ JavaScript կոդ ավելացնելու համար։-->
+<script>
+document.getElementById("demo").innerHTML = "Hello JavaScript!";
+</script>
+
+
+<!--<search> HTML-ում ստանդարտ (official) tag չէ — այսինքն՝ այն չի պատկանում HTML հիմնական տարրերին։-->
+<search>
+  <form>
+    <input name="fsrch" id="fsrch" placeholder="Search W3Schools">
+  </form>
+</search>
+
+
+<!--<section> իմաստային tag է, որը օգտագործվում է էջը բաժանելու համար առանձին թեմատիկ մասերի։-->
+<section>
+<h2>WWF History</h2>
+<p>The World Wide Fund for Nature (WWF) is an international organization working on issues regarding the conservation, research and restoration of the environment, formerly named the World Wildlife Fund. WWF was founded in 1961.</p>
+</section>
+
+<section>
+<h2>WWF's Symbol</h2>
+<p>The Panda has become the symbol of WWF. The well-known panda logo of WWF originated from a panda named Chi Chi that was transferred from the Beijing Zoo to the London Zoo in the same year of the establishment of WWF.</p>
+</section>
+
+
+
+<!--<select> օգտագործվում է ստեղծելու dropdown list (ընտրացանկ)։-->
+<label for="cars">Choose a car:</label>
+
+<select name="cars" id="cars">
+  <option value="volvo">Volvo</option>
+  <option value="saab">Lexus</option>
+  <option value="mercedes">Mercedes</option>
+  <option value="audi">Audi</option>
+</select>
+
+
+
+<!--<small> օգտագործվում է ցույց տալու համար փոքրացված կամ secondary text (ավելի քիչ կարևոր տեղեկատվություն)։-->
+<p>This is some normal text.</p>
+<p><small>This is some smaller text.</small></p>
+
+
+<!--<source> օգտագործվում է media ֆայլերի (audio/video/picture) տարբեր տարբերակներ տրամադրելու համար։-->
+<audio controls>
+  <source src="horse.ogv" type="audio/ogg">
+</audio>
+
+
+<!--<span>  օգտագործվում է որպես inline container՝ փոքր մասերի տեքստը կամ տարրերը առանձնացնելու համար։-->
+<p>My mother has <span style="color:blue">blue</span> eyes.</p>
+
+
+
+<!--<strong> HTML tag-ը օգտագործվում է ցույց տալու համար կարևոր (important) տեքստ։-->
+<strong>This text is important!</strong>
+
+
+
+
+<!--<style> օգտագործվում է էջի մեջ CSS (design / style) գրելուն համար։-->
+<html>
+<head>
+<style>
+  h1 {color:red;}
+  p {color:blue;}
+</style>
+</head>
+<body>
+
+<h1>A heading</h1>
+<p>A paragraph.</p>
+
+</body>
+</html>
+
+
+<!--<sub> օգտագործվում է ցույց տալու համար subscript (ստորին ինդեքսով տեքստ)։-->
+<p>This text contains <sub>subscript</sub> text.</p>
+
+
+
+<!--<summary> օգտագործվում է որպես կոճակ/վերնագիր, որը բացում կամ փակում է թաքնված բովանդակությունը։-->
+<details>
+  <summary>Epcot Center</summary>
+  <p>Epcot is a theme park at Walt Disney World Resort featuring exciting attractions, international pavilions, award-winning fireworks and seasonal special events.</p>
+</details>
+
+
+
+<!--<sup> HTML tag-ը օգտագործվում է ցույց տալու համար superscript (վերև բարձրացված տեքստ)։-->
+<p>This text contains <sup>superscript</sup> text.</p>
+
+
+
+<!--<svg> օգտագործվում է ստեղծելու համար vector graphics (վեկտորային նկարներ)՝ այսինքն պատկերներ, որոնք չեն կորցնում որակը zoom անելիս։-->
+<svg width="100" height="100">
+  <circle cx="50" cy="50" r="40" stroke="green" stroke-width="4" fill="yellow" />
+</svg>
+
+
+<!--<table> օգտագործվում է ստեղծելու համար աղյուսակ (table)՝ տվյալները տողերով և սյունակներով ցույց տալու համար։-->
+<table>
+  <tr>
+    <th>Month</th>
+    <th>Savings</th>
+  </tr>
+  <tr>
+    <td>January</td>
+    <td>$100</td>
+  </tr>
+</table>
+
+
+
+
+<!--<tbody> օգտագործվում է <table>-ի ներսում՝ աղյուսակի հիմնական տվյալների (body rows) բաժինը առանձնացնելու համար։-->
+<table>
+  <thead>
+    <tr>
+      <th>Month</th>
+      <th>Savings</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>January</td>
+      <td>$100</td>
+    </tr>
+    <tr>
+      <td>February</td>
+      <td>$80</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td>Sum</td>
+      <td>$180</td>
+    </tr>
+  </tfoot>
+</table>
+
+
+
+<!--<td> նշանակում է table data cell՝ աղյուսակի մեկ սովորական բջիջ (cell)։-->
+<table>
+  <tr>
+    <td>Cell A</td>
+    <td>Cell B</td>
+  </tr>
+  <tr>
+    <td>Cell C</td>
+    <td>Cell D</td>
+  </tr>
+</table>
+
+
+
+<!--<template> օգտագործվում է պահելու համար չցուցադրվող (hidden) HTML code, որը կարելի է հետո JavaScript-ով օգտագործել ու կրկնօրինակել (reuse)։-->
+<button onclick="showContent()">Show hidden content</button>
+
+<template>
+  <h2>Flower</h2>
+  <img src="img_white_flower.jpg" width="214" height="204">
+</template>
+
+<script>
+function showContent() {
+  let temp = document.getElementsByTagName("template")[0];
+  let clon = temp.content.cloneNode(true);
+  document.body.appendChild(clon);
+}
+</script>
+
+
+
+<!--<textarea> օգտագործվում է ստեղծելու համար մեծ տեքստային դաշտ, որտեղ user-ը կարող է գրել մի քանի տող (multi-line input)։-->
+<label for="w3review">Review of W3Schools:</label>
+
+<textarea id="w3review" name="w3review" rows="4" cols="50">
+At w3schools.com you will learn how to make a website. They offer free tutorials in all web development technologies.
+</textarea>
+
+
+<!--<tfoot> օգտագործվում է <table>-ի ներսում՝ ցույց տալու համար աղյուսակի footer մասը (վերջնական/ամփոփ տողերը)-->
+<table>
+  <thead>
+    <tr>
+      <th>Month</th>
+      <th>Savings</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>January</td>
+      <td>$100</td>
+    </tr>
+    <tr>
+      <td>February</td>
+      <td>$80</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td>Sum</td>
+      <td>$180</td>
+    </tr>
+  </tfoot>
+</table>
+
+
+
+<!--<time> օգտագործվում է ցույց տալու համար ժամանակ կամ ամսաթիվ (date/time)՝ մեքենայի համար հասկանալի ձևով։-->
+<p>Open from <time>10:00</time> to <time>21:00</time> every weekday.</p>
+
+<p>I have a date on <time datetime="2008-02-14 20:00">Valentines day</time>.</p>
+
+<video width="320" height="240" controls>
+  <source src="forrest_gump.mp4" type="video/mp4">
+  <source src="forrest_gump.ogg" type="video/ogg">
+  <track src="fgsubtitles_en.vtt" kind="subtitles" srclang="en" label="English">
+  <track src="fgsubtitles_no.vtt" kind="subtitles" srclang="no" label="Norwegian">
+</video>
+
+
+
+<!--<u> օգտագործվում է տեքստը underline (գիծ ներքև) անելու համար։-->
+<p>This is some <u>mispeled</u> text.</p>
+
+
+
+<!--<var> օգտագործվում է ցույց տալու համար variable (փոփոխական)՝ հիմնականում մաթեմատիկական կամ ծրագրավորման կոնտեքստում։-->
+<p>The area of a triangle is: 1/2 x <var>b</var> x <var>h</var>, where <var>b</var> is the base, and <var>h</var> is the vertical height.</p>
+
+
+<!--<wbr> նշանակում է Word Break Opportunity՝ այսինքն “որտեղ կարելի է բառը կոտրել (break անել)”։-->
+<p>To learn AJAX, you must be familiar with the XML<wbr>Http<wbr>Request Object.</p>
+
+</html>
